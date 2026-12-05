@@ -1,4 +1,4 @@
-import db from "../db/connect.ts";
+import db from "../db/connect";
 
 class Exercise {
 

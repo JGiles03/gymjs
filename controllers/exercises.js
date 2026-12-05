@@ -1,4 +1,4 @@
-import Exercise from '../models/Exercise.ts';
+import Exercise from '../models/Exercise';
 
 async function index(req, res) {
     try{
